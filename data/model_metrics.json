@@ -1,0 +1,6 @@
+{
+  "model_name": "Faster R-CNN (ResNet-50 FPN)",
+  "map_50_95": 0.753,
+  "map_50": 0.935,
+  "validation_note": "ostatnia epoka treningu — zmień po ponownym treningu"
+}

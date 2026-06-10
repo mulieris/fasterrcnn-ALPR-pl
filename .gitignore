@@ -1,0 +1,36 @@
+# Środowisko Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# Wirtualne środowiska (nie commituj — odtwórz: pip install -r requirements.txt)
+.venv
+.venv/
+.venv_new/
+venv/
+
+# macOS / IDE
+.DS_Store
+Icon
+Icon?
+*.swp
+.idea/
+
+# Modele — plik .pth przekracza limit 100 MiB GitHub; dodaj wagę przez Release / Git LFS / link zewnętrzny
+models/*.pth
+models/*.pt
+*.onnx
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Logi / tymczasowe
+*.log
+.pytest_cache/
+.mypy_cache/

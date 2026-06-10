@@ -1,0 +1,23 @@
+{
+  "note": "Wygenerowano przez eval_ocr.py (N=55 zdjęć ze wspólną detekcją).",
+  "backends": {
+    "keras": {
+      "n_images": 55,
+      "char_accuracy_pct": 50.8876,
+      "dopasowanie_dokladne_pct": 5.4545,
+      "CER_micro_pct": 49.1124
+    },
+    "easyocr": {
+      "n_images": 55,
+      "char_accuracy_pct": 52.9586,
+      "dopasowanie_dokladne_pct": 1.8182,
+      "CER_micro_pct": 47.0414
+    },
+    "tesseract": {
+      "n_images": 55,
+      "char_accuracy_pct": 18.6391,
+      "dopasowanie_dokladne_pct": 0.0,
+      "CER_micro_pct": 81.3609
+    }
+  }
+}

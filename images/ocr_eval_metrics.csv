@@ -1,0 +1,4 @@
+backend,n_images,CER_micro_pct,CER_macro_mean_pct,char_accuracy_1_minus_CER_micro_pct,dopasowanie_dokladne_pct,dopasowanie_dokladne_count
+keras,55,49.1124,51.3593,50.8876,5.4545,3
+easyocr,55,47.0414,48.8420,52.9586,1.8182,1
+tesseract,55,81.3609,82.3788,18.6391,0.0000,0

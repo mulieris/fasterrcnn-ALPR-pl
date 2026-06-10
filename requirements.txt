@@ -1,0 +1,16 @@
+# imgaug (keras-ocr) nie działa z NumPy 2.x – musi być pierwsza
+numpy>=1.24,<2
+torch>=2.0.0
+torchvision>=0.15.0
+# Tylko opencv-python (nie opencv-python-headless naraz z nim) — inaczej cv2 bywa „pusty” (brak cvtColor).
+# OpenCV 4.12+ często wymaga NumPy 2.x; keras-ocr/imgaug wymaga NumPy < 2
+opencv-python>=4.8,<4.12
+Pillow
+pycocotools
+matplotlib
+pandas
+# OCR – keras-ocr 0.9.3: przy pierwszym użyciu inference automatycznie łata recognition.py (Dense + Keras 3)
+tensorflow>=2.10,<2.20
+keras-ocr
+easyocr
+pytesseract
